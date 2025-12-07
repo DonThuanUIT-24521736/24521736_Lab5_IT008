@@ -1,0 +1,11 @@
+D:\Visual Programming\LAB\Lab5\Bai09\bin\Debug\Bai09.exe.config
+D:\Visual Programming\LAB\Lab5\Bai09\bin\Debug\Bai09.exe
+D:\Visual Programming\LAB\Lab5\Bai09\bin\Debug\Bai09.pdb
+D:\Visual Programming\LAB\Lab5\Bai09\obj\Debug\Bai09.csproj.AssemblyReference.cache
+D:\Visual Programming\LAB\Lab5\Bai09\obj\Debug\Bai09.Form1.resources
+D:\Visual Programming\LAB\Lab5\Bai09\obj\Debug\Bai09.Properties.Resources.resources
+D:\Visual Programming\LAB\Lab5\Bai09\obj\Debug\Bai09.csproj.GenerateResource.cache
+D:\Visual Programming\LAB\Lab5\Bai09\obj\Debug\Bai09.csproj.CoreCompileInputs.cache
+D:\Visual Programming\LAB\Lab5\Bai09\obj\Debug\Bai09.exe
+D:\Visual Programming\LAB\Lab5\Bai09\obj\Debug\Bai09.pdb
+D:\Visual Programming\LAB\Lab5\Bai09\obj\Debug\Bai09.exe.config
